@@ -1,0 +1,18 @@
+aiohttp
+aiofile
+aiopath
+websockets
+Консольная утилита (main.py)
+
+py main.py <days> — показать курс EUR и USD за последние <days> дней (максимум 10).
+
+py main.py <days> <CURRENCY1> <CURRENCY2> ... — показать курс указанных валют за последние <days> дней.
+(Например: py main.py 5 GBP PLN CHF)
+
+WebSocket-чат (chat.py)
+
+exchange — показать текущий курс валют (EUR и USD).
+
+exchange <days> — показать курс валют за последние <days> дней (максимум 10).
+
+Любое другое сообщение — отправляется в чат всем подключённым пользователям.
